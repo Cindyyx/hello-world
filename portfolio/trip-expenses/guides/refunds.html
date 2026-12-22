@@ -25,13 +25,13 @@
 <section id="add"><h2><a href="refunds.html#add"><span class="l-en">Add a refund</span><span class="l-fr" lang="fr">Ajouter un remboursement</span></a></h2><div class="l-en">
 <ol class="steps">
 <li>Open the expense and tap <b>Edit</b>.</li>
-<li>In the <b>Refunds</b> box, tap "Got money back? Add a refund".</li>
+<li>In the <b>Refunds</b> box, tap "Got money back? Add a refund" (or <b>Add a bonus / promo</b> for a promo or cashback).</li>
 <li>Enter the amount (all or part), the date, who it's for (everyone in the split by default) and an optional note.</li>
 </ol>
 </div><div class="l-fr" lang="fr">
 <ol class="steps">
 <li>Ouvrez la dépense et touchez <b>Modifier</b>.</li>
-<li>Dans la boîte <b>Remboursements</b>, touchez « De l'argent remboursé? Ajouter un remboursement ».</li>
+<li>Dans la boîte <b>Remboursements</b>, touchez « De l'argent remboursé? Ajouter un remboursement » (ou <b>Ajouter un bonus / une promo</b> pour une promo ou une remise en argent).</li>
 <li>Entrez le montant (total ou partiel), la date, pour qui il est (tout le monde dans le partage par défaut) et une note facultative.</li>
 </ol>
 </div></section><section id="math"><h2><a href="refunds.html#math"><span class="l-en">What changes</span><span class="l-fr" lang="fr">Ce qui change</span></a></h2><div class="l-en">
@@ -40,9 +40,41 @@
 </div><div class="l-fr" lang="fr">
 <p>Comme un remboursement dans un système de paiement, l'argent retourne à la personne qui a payé, et le remboursement est sa propre entrée à côté de la dépense. Les parts des personnes concernées baissent en proportion de leurs parts, en cents entiers qui tombent juste. Ces personnes doivent donc moins au payeur dans le règlement.</p>
 <div class="example"><span class="k">Dans la liste</span>↩ 90,00 $ CAD remboursés à Cindy</div>
+</div></section><section id="promo"><h2><a href="refunds.html#promo"><span class="l-en">Points and promos</span><span class="l-fr" lang="fr">Points et promos</span></a></h2><div class="l-en">
+<p>Everything that came back stays on the expense, as its own line. Points that paid for it go in as a refund. A promo or cashback on top goes in with <b>Add a bonus / promo</b>. Unlike a refund, a bonus can take the expense below zero.</p>
+<p>Each line asks <b>Who gets it?</b></p>
+<ul>
+<li><b>Everyone:</b> everyone's share goes down, so they owe the payer less. If a share goes below zero, the payer owes that person their part in Tally up.</li>
+<li><b>Only the payer</b> ("Only me" when it's you): the payer keeps it all. What the others owe doesn't change.</li>
+<li>You can still pick just some people, like any refund.</li>
+</ul>
+<p>Tap the <b>i</b> next to Refunds in the app for a quick reminder.</p>
+<div class="example"><span class="k">Example</span>Hotel 882.00 paid by Cindy, split by 3 · points − 882.00 · promo − 100.00</div>
+<ul>
+<li>Points and promo only Cindy's: Thien and Trang each owe Cindy 294.00</li>
+<li>Points Cindy's, promo shared: 294.00 − 33.33 = 260.67 each</li>
+<li>Points shared, promo Cindy's: 294.00 − 294.00 = 0.00, nobody owes</li>
+<li>Both shared: 294.00 − 294.00 − 33.33 = − 33.33, so Cindy owes Thien and Trang 33.33 each</li>
+</ul>
+</div><div class="l-fr" lang="fr">
+<p>Tout ce qui est revenu reste sur la dépense, comme une ligne à part. Les points qui l'ont payée s'ajoutent comme remboursement. Une promo ou une remise en argent en plus s'ajoute avec <b>Ajouter un bonus / une promo</b>. Contrairement à un remboursement, un bonus peut faire passer la dépense sous zéro.</p>
+<p>Chaque ligne demande <b>Qui le reçoit?</b></p>
+<ul>
+<li><b>Tout le monde :</b> la part de chacun baisse, donc ils doivent moins au payeur. Si une part passe sous zéro, le payeur doit sa part à cette personne dans le règlement.</li>
+<li><b>Seulement le payeur</b> (« Seulement moi » si c'est vous) : le payeur garde tout. Ce que les autres doivent ne change pas.</li>
+<li>Vous pouvez toujours choisir seulement certaines personnes, comme pour tout remboursement.</li>
+</ul>
+<p>Touchez le <b>i</b> à côté de Remboursements dans l'appli pour un rappel rapide.</p>
+<div class="example"><span class="k">Exemple</span>Hôtel 882,00 payé par Cindy, partagé en 3 · points − 882,00 · promo − 100,00</div>
+<ul>
+<li>Points et promo seulement à Cindy : Thien et Trang doivent chacun 294,00 à Cindy</li>
+<li>Points à Cindy, promo partagée : 294,00 − 33,33 = 260,67 chacun</li>
+<li>Points partagés, promo à Cindy : 294,00 − 294,00 = 0,00, personne ne doit rien</li>
+<li>Les deux partagés : 294,00 − 294,00 − 33,33 = − 33,33, donc Cindy doit 33,33 à Thien et à Trang</li>
+</ul>
 </div></section><section id="rules"><h2><a href="refunds.html#rules"><span class="l-en">Rules</span><span class="l-fr" lang="fr">Règles</span></a></h2><div class="l-en">
 <ul>
-<li>Refunds can't add up to more than the expense.</li>
+<li>Refunds can't add up to more than the expense. A bonus / promo can, and takes the expense below zero.</li>
 <li>The expense's amount can't be edited below what came back.</li>
 <li>The saved amount and shares stay as they were; the refund comes off when the trip is read.</li>
 <li>Exports show the expense at what it came to, and the shares still add up.</li>
@@ -50,7 +82,7 @@
 </ul>
 </div><div class="l-fr" lang="fr">
 <ul>
-<li>Les remboursements ne peuvent pas dépasser la dépense.</li>
+<li>Les remboursements ne peuvent pas dépasser la dépense. Un bonus / une promo peut, et fait passer la dépense sous zéro.</li>
 <li>Le montant de la dépense ne peut pas être modifié sous ce qui a été remboursé.</li>
 <li>Le montant et les parts enregistrés restent tels quels; le remboursement est soustrait à la lecture du voyage.</li>
 <li>Les exportations montrent la dépense à ce qu'elle a coûté au final, et les parts tombent toujours juste.</li>
